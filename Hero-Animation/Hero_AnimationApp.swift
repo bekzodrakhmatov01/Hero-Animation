@@ -2,7 +2,7 @@
 //  Hero_AnimationApp.swift
 //  Hero-Animation
 //
-//  Created by Alijonov Shohruhmirzo on 04/08/25.
+//  Created by Bekzod Rahmatov on 04/08/25.
 //
 
 import SwiftUI
